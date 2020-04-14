@@ -1,1 +1,1 @@
-1. [Spesifications](https://github.com/erolcanozgen/tahminn/wiki/Functional-Spesifications)
+1. [Spesifications](https://github.com/erolcanozgen/tahminn/wiki/Spesifications)

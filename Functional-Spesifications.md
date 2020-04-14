@@ -1,6 +1,3 @@
-1. User log-in to the system with using gmail account.
-2. User sees avilable predictions.
-3. User shares his predictions in the time line.
-4. User predicts the outcomes.
-5. User gets points according to correct predictions
-  
+1. [Erol FS](https://github.com/erolcanozgen/tahminn/wiki/Erol-FS)
+2. [Gokay FS](https://github.com/erolcanozgen/tahminn/wiki/Gokay-FS)
+3. [Ibrahim FS](https://github.com/erolcanozgen/tahminn/wiki/%C4%B0brahim-FS)

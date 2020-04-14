@@ -1,1 +1,1 @@
-Welcome to the tahminn wiki!
+1. [Functional Spesifications](https://github.com/erolcanozgen/tahminn/wiki/Functional-Spesifications)

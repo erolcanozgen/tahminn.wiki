@@ -3,6 +3,7 @@
 1. User can login via Twitter account
 1. User can login via Facebook account
 1. User can login via Gmail account
+1. User can login with username and password (for users do not have social media)
 
 **Interests**
 1. User should give his/her interests after first login operation (minimum 3 interests)

@@ -26,6 +26,7 @@
 ### Prediction
 1. Prediction description
 1. Available predictions for the event (specific predictions for event types)
+1. Deadline of the event
 1. (If sport event) Form status of the competing teams
 1. (If sport event) Links to a preferred data source for the teams
 1. News about the event that will be predicted

@@ -8,6 +8,12 @@
 1. User should give his/her interests after first login operation (minimum 3 interests)
 1. System can recommend prediction suggestions to user
 
+**Profile page**
+1. User can configure his/her profile settings
+    * picture
+    * description
+    * interests
+
 **Predictions**
 1. User can predict an outcome
 1. User can share the predict on Twitter
@@ -44,6 +50,14 @@
 **Suggestion**
 1. User can suggest a new prediction with a template
 1. User can give feedback about the overall application
+
+**Admins**
+1. Admins can add a new prediction
+1. Admin can enter the result of a prediction
+
+**Automated predictions**
+1. System can add predictions automatically (ex: next week matches for Premier League, next week matches for Euroleague)
+1. System can get the prediction outcomes automatically
 
 # Restrictions
 1. Predictions are unique, there can not be multiple item for the same prediction

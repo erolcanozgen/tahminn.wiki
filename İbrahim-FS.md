@@ -1,3 +1,4 @@
+# Features
 **Login**
 1. User can login via Twitter account
 1. User can login via Facebook account
@@ -44,6 +45,8 @@
 1. User can suggest a new prediction with a template
 1. User can give feedback about the overall application
 
-
-
+# Restrictions
+1. Predictions are unique, there can not be multiple item for the same prediction
+1. User can not predict multiple times for a prediction but can change it before the deadline
+1. It is not possible to predict after the deadline
 

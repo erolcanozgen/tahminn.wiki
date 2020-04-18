@@ -6,3 +6,7 @@
 1. [Icons](https://github.com/erolcanozgen/tahminn/wiki/Icon-Decision)
    1. [Gökay's suggestions](https://github.com/erolcanozgen/tahminn/wiki/G%C3%B6kay-Resources)
    1. [İbrahim's suggestions](https://github.com/erolcanozgen/tahminn/wiki/Ibrahim-Suggestions)
+   1. [Erol's suggestions](https://github.com/erolcanozgen/tahminn/wiki/Erol's-Suggestions)
+
+
+

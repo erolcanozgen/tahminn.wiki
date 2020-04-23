@@ -1,6 +1,10 @@
 # Icon suggestions
 
-![](https://user-images.githubusercontent.com/5947995/79638815-3e606580-8190-11ea-8f63-6b3461fd7f8f.png) + ![](https://user-images.githubusercontent.com/6108646/79644337-faca2380-81b0-11ea-9761-9f5f8eb9dc7c.png)
+Final 2
+
+![image](https://user-images.githubusercontent.com/36572727/80118254-d1ced780-8590-11ea-93fb-73097950a24f.png)
+
+![image](https://user-images.githubusercontent.com/36572727/80118362-f6c34a80-8590-11ea-809b-8f5312877a96.png)
 
 [Gökay's suggestions](https://github.com/erolcanozgen/tahminn/wiki/G%C3%B6kay-Resources)
 
